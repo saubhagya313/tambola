@@ -46,7 +46,7 @@ while True:
             continue
 
         if number in called_numbers:
-            print("⚠ Number already called.")
+            print(" Number already called !! try with diff no")
             continue
 
         called_numbers.append(number)
